@@ -1,3 +1,4 @@
+<img width="408" height="102" alt="image" src="https://github.com/user-attachments/assets/ed32bdc9-a62e-407f-8f79-d61ee112795d" />
 <img width="350" height="350" alt="109 sin título 2026 12 02-09 34_20261202214849" src="https://github.com/user-attachments/assets/9ae655e3-c5da-4b4f-bd81-73b3a9959421" />                                                
   
        
